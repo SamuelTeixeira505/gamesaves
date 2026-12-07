@@ -1,0 +1,1073 @@
+Mono path[0] = 'S:/steamapps/common/Hollow Knight/hollow_knight_Data/Managed'
+Mono config path = 'S:/steamapps/common/Hollow Knight/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.0.61f1 (74a0adb02c31)
+[Subsystems] Discovering subsystems at path S:/steamapps/common/Hollow Knight/hollow_knight_Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Radeon(TM) RX 460 Graphics (ID=0x67ef)
+    Vendor:   ATI
+    VRAM:     3840 MB
+    Driver:   35.0.65535.65535
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.264 seconds
+- Finished resetting the current domain, in  0.004 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+UnloadTime: 0.555400 ms
+Steam initializing
+Steam logged in as _MAKOTO_
+Selected online subsystem SteamOnlineSubsystem
+Couldn't find a Game Manager, make sure one exists in the scene.
+Discovered supported languages: DE, EN, ES, FR, IT, JA, KO, PT, RU, ZH, ZH_TW
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded saved language code 'PT'
+Restored language code 'PT'
+Unloading 49 unused Assets to reduce memory usage. Loaded Objects now: 4274.
+Total: 2.634500 ms (FindLiveObjects: 0.235000 ms CreateObjectMapping: 0.111300 ms MarkObjects: 2.250000 ms  DeleteObjects: 0.038000 ms)
+
+Couldn't find GameCameras, make sure one exists in the scene.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Steam stats received.
+Didn't need to wait for PlayerPrefs load.
+Couldn't find GameCameras, make sure one exists in the scene.
+UnloadTime: 6.442000 ms
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+Performing automatic level start.
+Game controller set to None.
+Loaded saved language code 'PT'
+Restored language code 'PT'
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+pd.maxHealth: 6 pd.maxHealthBase: 6
+Unloading 66 unused Assets to reduce memory usage. Loaded Objects now: 47392.
+Total: 48.891000 ms (FindLiveObjects: 3.529700 ms CreateObjectMapping: 1.554200 ms MarkObjects: 43.650900 ms  DeleteObjects: 0.155900 ms)
+
+Making UI menu lean.
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 179 unused Assets to reduce memory usage. Loaded Objects now: 52811.
+Total: 61.820400 ms (FindLiveObjects: 4.189300 ms CreateObjectMapping: 1.564400 ms MarkObjects: 55.009600 ms  DeleteObjects: 1.056500 ms)
+
+Attempting to update blur with no renderer. Will try to find it now...
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Could not find FSM: Enough Geo
+LoadLevel: Cinematic_Stag_travel
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.501700 ms
+Performing automatic level start.
+Unloading 1261 unused Assets to reduce memory usage. Loaded Objects now: 55840.
+Total: 79.058800 ms (FindLiveObjects: 4.168900 ms CreateObjectMapping: 2.130100 ms MarkObjects: 69.601700 ms  DeleteObjects: 3.157600 ms)
+
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Color primaries 0 is unknown or unsupported by WindowsMediaFoundation. Falling back to default may result in color shift. S:\steamapps\common\Hollow Knight\hollow_knight_Data\sharedassets8.resource
+Attempting to set `time` on an audio source that has a resource assigned that is not a clip is ignored!
+No Tilemap, refreshing GameManager
+Could not find FSM: advance_conversation
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Direct3D: detected that using refresh rate causes time drift. Will stop trusting refresh rate until the game window is moved.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Object Pool attached to GlobalPool could not find a copy of Relic Get Msg, Instantiating a new one.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Object Pool attached to GlobalPool could not find a copy of Audio Player NoDestroy, Instantiating a new one.
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Could not find FSM: Control Lever
+Steam overlay became opened.
+Steam overlay became closed.
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Bump Height: 0.00528717
+Bump Height: 0.00528717
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.6023636
+Bump Height: 0.5997696
+Bump Height: 0.0011518
+Object Pool attached to GlobalPool could not find a copy of Hit Puff Med, Instantiating a new one.
+Object Pool attached to GlobalPool has run out of Hit Puff Med prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Hit Puff Med prefabs, Instantiating an additional one.
+Additively loaded scene: Ruins1_24_boss in sequence
+Could not find FSM: damages_hero
+Could not find FSM: health_manager_enemy
+Object Pool attached to GlobalPool has run out of White Flash R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of White Flash R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Audio Player NoDestroy prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Pushing achievement SOUL_MASTER_DEFEAT
+Steam achievement SOUL_MASTER_DEFEAT (0/0) upload complete
+Object Pool attached to GlobalPool could not find a copy of White Wave Default R, Instantiating a new one.
+Object Pool attached to GlobalPool has run out of Audio Player NoDestroy prefabs, Instantiating an additional one.
+Bump Height: 0.0001525879
+Bump Height: 0.0001525879
+Bump Height: 0.0001525879
+Bump Height: 0.0009117126
+Bump Height: 0.0009117126
+Bump Height: 0.0009117126
+Object Pool attached to GlobalPool has run out of Hit Puff Med prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Bump Height: 0.005500793
+Bump Height: 0.005500793
+Could not find FSM: Mage Lord
+Could not find FSM: Mage Lord
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Bump Height: 0.005500793
+Bump Height: 0.005500793
+Could not find FSM: Mage Lord
+Could not find FSM: Mage Lord
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Bump Height: 0.005500793
+Bump Height: 0.005500793
+Could not find FSM: Mage Lord
+Could not find FSM: Mage Lord
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Additively loaded scene: Ruins1_24_boss_defeated in sequence
+Bump Height: 0.003204823
+Bump Height: 0.003204823
+Bump Height: 0.0011518
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Hazard Respawn Trigger (2) does not have a Hazard Respawn Marker Set
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.0052948
+Bump Height: 0.0052948
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Hazard Respawn Trigger (2) does not have a Hazard Respawn Marker Set
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Bump Height: 0.00528717
+Bump Height: 0.00528717
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Hazard Respawn Trigger (2) does not have a Hazard Respawn Marker Set
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Hazard Respawn Trigger (1) does not have a Hazard Respawn Marker Set
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.00528717
+Could not find FSM: Enough Geo
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+PlayerData: Could not find field named , check variable name exists and FSM variable string is correct.
+Object Pool attached to GlobalPool could not find a copy of Dripper White, Instantiating a new one.
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Unsupported type: null
+Object Pool attached to GlobalPool could not find a copy of Plat Stream Water, Instantiating a new one.
+Object Pool attached to GlobalPool has run out of Plat Stream Water prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Stream Water prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Unsupported type: null
+Could not find FSM: damages_enemy
+Could not find FSM: damages_enemy
+Could not find FSM: damages_enemy
+Could not find FSM: damages_enemy
+Could not find FSM: damages_enemy
+Could not find FSM: damages_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Failed to find GameObject 'Spitter' to send KILLED to.
+Failed to find GameObject 'Spitter' to send KILLED to.
+Failed to find GameObject 'Spitter' to send KILLED to.
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Could not find FSM: damages_hero
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+PlayerData: Could not find field named , check variable name exists and FSM variable string is correct.
+Bump Height: 1.907349E-06
+Bump Height: 1.907349E-06
+Bump Height: 1.907349E-06
+Bump Height: 1.907349E-06
+Bump Height: 1.907349E-06
+Bump Height: 1.907349E-06
+Bump Height: 1.907349E-06
+Object Pool attached to GlobalPool could not find a copy of Shot Mawlek, Instantiating a new one.
+Object Pool attached to GlobalPool has run out of Shot Mawlek prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Shot Mawlek prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Shot Mawlek prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Shot Mawlek prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Shot Mawlek prefabs, Instantiating an additional one.
+Unsupported type: null
+Unsupported type: null
+Unsupported type: null
+Unsupported type: null
+PlayerData: Could not find field named , check variable name exists and FSM variable string is correct.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of particle_orange blood prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Audio Player NoDestroy prefabs, Instantiating an additional one.
+Pushing achievement BROKEN_VESSEL
+Steam achievement BROKEN_VESSEL (0/0) upload complete
+Object Pool attached to GlobalPool has run out of Audio Player NoDestroy prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of IK Projectile DS prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of IK Projectile DS prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of IK Projectile DS prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of IK Projectile DS prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Parasite Balloon Spawner prefabs, Instantiating an additional one.
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.CreateStartedPools () [0x0001f] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at EnemyDeathEffects.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+NullReferenceException: Object reference not set to an instance of an object.
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00018] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInternal (System.Type type, System.Boolean useSearchTypeAsArrayReturnType, System.Boolean recursive, System.Boolean includeInactive, System.Boolean reverse, System.Object resultList) [0x00006] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at UnityEngine.GameObject.GetComponentsInChildren[T] (System.Boolean includeInactive) [0x00001] in <89f741081c874c65b780dbd6a0d8d33e>:0 
+  at ObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean runInitialisation) [0x001b7] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreatePool (UnityEngine.GameObject prefab, System.Int32 initialPoolSize, System.Boolean initialiseSpawnedObjects) [0x00007] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.CreateStartupPools () [0x0005b] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.OnStart () [0x00018] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+  at PersonalObjectPool.Start () [0x00000] in <3a907e0e6b454ce4a276a8885caacff4>:0 
+
+Could not find FSM: Enough Geo
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: Control Lever
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Bump Height: 0.005290985
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: health_manager_enemy
+Could not find FSM: Enough Geo
+LoadLevel: Cinematic_Stag_travel
+Unloading 118 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.785500 ms
+Performing automatic level start.
+Unloading 9601 unused Assets to reduce memory usage. Loaded Objects now: 62051.
+Total: 123.539600 ms (FindLiveObjects: 5.464200 ms CreateObjectMapping: 3.420900 ms MarkObjects: 83.008200 ms  DeleteObjects: 31.645700 ms)
+
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Color primaries 0 is unknown or unsupported by WindowsMediaFoundation. Falling back to default may result in color shift. S:\steamapps\common\Hollow Knight\hollow_knight_Data\sharedassets8.resource
+Attempting to set `time` on an audio source that has a resource assigned that is not a clip is ignored!
+No Tilemap, refreshing GameManager
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Could not find FSM: health_manager_enemy
+Creating new CinematicVideoPlayer for in game video
+Color primaries 0 is unknown or unsupported by WindowsMediaFoundation. Falling back to default may result in color shift. S:/steamapps/common/Hollow Knight/hollow_knight_Data/sharedassets16.resource
+Starting cinematic video player in game video.
+Could not find FSM: health_manager_enemy
+PlayOneShot was called with a null AudioClip.
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: health_manager_enemy
+Could not find FSM: Control Lever
+Could not find FSM: Control Lever
+Bump Height: 0.005290985
+Unloading 48 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 16.543600 ms
+No Tilemap, refreshing GameManager
+Using fallback 1 to find tilemap. Scene  requires manual fixing.
+Using fallback 2 to find tilemap. Scene  requires manual fixing.
+Failed to find tilemap in  entirely.
+No Tilemap found!
+Unloading 3254 unused Assets to reduce memory usage. Loaded Objects now: 61293.
+Total: 74.960400 ms (FindLiveObjects: 4.964500 ms CreateObjectMapping: 2.173600 ms MarkObjects: 58.298500 ms  DeleteObjects: 9.523300 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.196000 ms
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+Performing automatic level start.
+Game controller set to None.
+Loaded saved language code 'PT'
+Restored language code 'PT'
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Unloading 886 unused Assets to reduce memory usage. Loaded Objects now: 50366.
+Total: 65.290600 ms (FindLiveObjects: 3.605600 ms CreateObjectMapping: 1.461600 ms MarkObjects: 57.360400 ms  DeleteObjects: 2.862300 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+pd.maxHealth: 6 pd.maxHealthBase: 6
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 50368.
+Total: 69.267400 ms (FindLiveObjects: 3.712100 ms CreateObjectMapping: 1.457300 ms MarkObjects: 64.009600 ms  DeleteObjects: 0.087800 ms)
+
+Making UI menu lean.
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 185 unused Assets to reduce memory usage. Loaded Objects now: 54614.
+Total: 76.396600 ms (FindLiveObjects: 3.979300 ms CreateObjectMapping: 1.806900 ms MarkObjects: 70.104700 ms  DeleteObjects: 0.505300 ms)
+
+Attempting to update blur with no renderer. Will try to find it now...
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Could not find FSM: Enough Geo
+LoadLevel: Cinematic_Stag_travel
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.469700 ms
+Performing automatic level start.
+Unloading 1033 unused Assets to reduce memory usage. Loaded Objects now: 59448.
+Total: 84.326300 ms (FindLiveObjects: 4.720900 ms CreateObjectMapping: 2.166200 ms MarkObjects: 75.116000 ms  DeleteObjects: 2.322500 ms)
+
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Color primaries 0 is unknown or unsupported by WindowsMediaFoundation. Falling back to default may result in color shift. S:\steamapps\common\Hollow Knight\hollow_knight_Data\sharedassets8.resource
+Attempting to set `time` on an audio source that has a resource assigned that is not a clip is ignored!
+No Tilemap, refreshing GameManager
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Dust prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+PlayOneShot was called with a null AudioClip.
+Object Pool attached to GlobalPool has run out of Plat Dust prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Stream Dust prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Dust prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Stream Dust prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Stream Dust prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Strike Nail R prefabs, Instantiating an additional one.
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+Could not find FSM: Enough Geo
+Could not find FSM: Enough Geo
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Persistent Bool Item - Couldn't reset value on FSM because it's missing.
+Object Pool attached to GlobalPool has run out of Charm Place Effect prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Charm Place Effect prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Charm Place Effect prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Charm Place Effect prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Run Effects prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Rocks prefabs, Instantiating an additional one.
+Using fallback 1 to find tilemap. Scene Crossroads_11_alt requires manual fixing.
+Object Pool attached to GlobalPool could not find a copy of Plat Grass, Instantiating a new one.
+Object Pool attached to GlobalPool has run out of Plat Grass prefabs, Instantiating an additional one.
+Persistent Bool Item (Vine Platform (1)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (4)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (3)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (5)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (2)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (6)) does not have a PlayMakerFSM attached to read state from.
+Coroutine continue failure
+Persistent Bool Item (Vine Platform (3)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (2)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (1)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform) does not have a PlayMakerFSM attached to read state from.
+Instantiate!
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Slash Impact R prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool could not find a copy of Audio Player NoDestroy, Instantiating a new one.
+Persistent Bool Item (Vine Platform (3)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (2)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform (1)) does not have a PlayMakerFSM attached to read state from.
+Persistent Bool Item (Vine Platform) does not have a PlayMakerFSM attached to read state from.
+Object Pool attached to GlobalPool has run out of Plat Grass prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Grass prefabs, Instantiating an additional one.
+Object Pool attached to GlobalPool has run out of Plat Grass prefabs, Instantiating an additional one.
+Unsupported type: null
+Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.356800 ms
+No Tilemap, refreshing GameManager
+Using fallback 1 to find tilemap. Scene  requires manual fixing.
+Using fallback 2 to find tilemap. Scene  requires manual fixing.
+Failed to find tilemap in  entirely.
+No Tilemap found!
+Unloading 6014 unused Assets to reduce memory usage. Loaded Objects now: 59682.
+Total: 82.156100 ms (FindLiveObjects: 5.298600 ms CreateObjectMapping: 2.562400 ms MarkObjects: 58.245900 ms  DeleteObjects: 16.049000 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.234000 ms
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+Performing automatic level start.
+Game controller set to None.
+Loaded saved language code 'PT'
+Restored language code 'PT'
+Attempting to get `timeSamples` on an audio source that has a resource assigned that is not a clip is ignored!
+pd.maxHealth: 6 pd.maxHealthBase: 6
+Unloading 556 unused Assets to reduce memory usage. Loaded Objects now: 51474.
+Total: 64.233400 ms (FindLiveObjects: 3.752200 ms CreateObjectMapping: 1.496200 ms MarkObjects: 57.489900 ms  DeleteObjects: 1.494500 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 51476.
+Total: 59.597600 ms (FindLiveObjects: 3.774300 ms CreateObjectMapping: 1.620700 ms MarkObjects: 54.043800 ms  DeleteObjects: 0.158200 ms)
+
+Shutting down Steam API.
+[Physics::Module] Cleanup current backned.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
